@@ -1,0 +1,20 @@
+{
+  "name": "Смета плотника",
+  "short_name": "Смета",
+  "description": "Сметы, материалы и документы плотника",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7ecdb",
+  "theme_color": "#65401e",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
